@@ -1,5 +1,6 @@
+currently configured to:
 # College Event Calendar
-View events of various clubs in one calendar.
+View events of various college-clubs in one calendar.
 
 ---
 
